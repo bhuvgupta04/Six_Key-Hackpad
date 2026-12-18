@@ -1,0 +1,10 @@
+Item,Quantity,Specification,Notes
+Seeed XIAO RP2040,1,Controller module,Required; verify exact footprint and pinout
+MX-compatible mechanical switch,3,1u PCB-mount,Choose compatible 5-pin or 3-pin footprint
+EC11 rotary encoder with push switch,1,Vertical or horizontal variant,Footprint must match exact purchased part
+Keycaps,3,MX stem 1u,Optional
+M2 screws,4,Length to suit enclosure,Confirm after CAD fit check
+M2 heat-set inserts,4,Brass,Optional; verify insert-hole dimensions
+Custom 2-layer PCB,1,FR-4,Order only after ERC/DRC and footprint review
+3D-printed top plate,1,PETG or PLA,Check switch fit and print tolerance
+3D-printed bottom shell,1,PETG or PLA,Check USB-C and screw clearances
