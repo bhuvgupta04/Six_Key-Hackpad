@@ -1,4 +1,4 @@
-# Six Key Hackpad — design workspace
+# Six_Key-Hackpad — 3-key macropad + rotary encoder
 
 > **Status: prototype design in progress. Not yet manufacturing-ready or submitted.**
 
